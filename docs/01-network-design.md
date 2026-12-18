@@ -1,6 +1,6 @@
 # nxolabs Network Design
 
-This doc covers how the network is physically and logically put together: the topology, the IP plan, how VLANs get from the firewall to each device, and why I made the choices I did. For the actual firewall rules, check out [01-firewall-policy.md](01-firewall-policy.md).
+This doc covers how the network is physically and logically put together: the topology, the IP plan, how VLANs get from the firewall to each device, and why I made the choices I did. For the actual firewall rules, check out [02-firewall-policy.md](02-firewall-policy.md).
 
 > **Note:** This doc is sanitized on purpose. IPs are masked as `10.X.[VLAN].[host]`, and hostnames, usernames, interface names and config exports are left out.
 
@@ -191,5 +191,5 @@ The Proxmox host itself sits on MGMT, the same way you'd keep a VMware host's ma
 
 ## Related Docs
 
-- [Firewall Policy](firewall-policy.md): every rule, alias and the reason behind it
+- [02-Firewall Policy](02-firewall-policy.md): every rule, alias and the reason behind it
 - [README](../README.md): the quick overview of the whole lab
