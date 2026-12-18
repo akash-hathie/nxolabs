@@ -20,7 +20,8 @@ I built this to get hands-on with network infrastructure and security instead of
 ---
 
 ## Network Diagram
-Full design breakdown: [docs/network-design.md](docs/network-design.md)
+
+*Full design breakdown: [docs/network-design.md](docs/network-design.md)*
 
 ```mermaid
 flowchart LR
@@ -75,6 +76,7 @@ Subnets follow a simple pattern: `10.X.[VLAN ID].0/24`. The VLAN ID is the third
 ---
 
 ## Firewall Policy
+
 Full rule-by-rule breakdown: [docs/firewall-policy.md](docs/firewall-policy.md)
 
 The whole thing is built on **default deny**. If I didn't write a rule allowing it, it doesn't happen.
@@ -155,6 +157,8 @@ I don't trust a rule until I've tested it.
 ---
 
 ## Lessons Learned
+
+Full write-ups for every lesson: [docs/lessons-learned.md](docs/lessons-learned.md)
 
 Some of the stuff that tripped me up and what I learned from it:
 
