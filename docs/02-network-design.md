@@ -1,6 +1,6 @@
 # nxolabs Network Design
 
-This doc covers how the network is physically and logically put together: the topology, the IP plan, how VLANs get from the firewall to each device, and why I made the choices I did. For the actual firewall rules, check out [firewall-policy.md](firewall-policy.md).
+This doc covers how the network is physically and logically put together: the topology, the IP plan, how VLANs get from the firewall to each device, and why I made the choices I did. For the actual firewall rules, check out [firewall-policy.md](01-firewall-policy.md).
 
 > **Note:** This doc is sanitized on purpose. IPs are masked as `10.X.[VLAN].[host]`, and hostnames, usernames, interface names and config exports are left out.
 
