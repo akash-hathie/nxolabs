@@ -172,16 +172,22 @@ Some of the stuff that tripped me up and what I learned from it:
 
 ## Roadmap
 
+### ✅ Done
 - [x] VLAN segmentation across 6 zones
 - [x] Default deny firewall policy with logging
 - [x] Camera jail and IoT DNS enforcement
-- [x] Internal CA, MFA on the firewall
+- [x] Internal CA, named admin account, and MFA on the firewall
 - [x] Suricata IDS + DNS blocklists
+
+### 🔨 Up next
+- [ ] **Home Assistant**: the firewall rule is already staged, just waiting on the VM
+- [ ] **Frigate NVR with Reolink cameras**: the firewall rule is staged, waiting on the camera setup
+- [ ] **Monit email alerts for the firewall**: waiting on an alerts email address under my own domain
+- [ ] **Switch Suricata from IDS to IPS** once it's tuned and I trust it not to block legit traffic
+
+### 📋 Planned
 - [ ] WireGuard for remote access (instead of exposing anything publicly)
-- [ ] Monit email alerts for the firewall
-- [ ] Active Directory identity lab
-- [ ] Wazuh SIEM
-- [ ] Frigate NVR with Reolink cameras
-- [ ] Home Assistant
+- [ ] Wazuh SIEM, added after the first phase of my identity lab so it catches identity events
 - [ ] Immich for photo backup
-- [ ] Switch Suricata from IDS to IPS once it's tuned
+
+> The Active Directory identity lab has its own repo: [hybrid-identity-lab](https://github.com/akash-hathie/hybrid-identity-lab)
