@@ -4,7 +4,7 @@ My home lab. It's a segmented network built on OPNsense, Proxmox and a managed s
 
 I built this to get hands-on with network infrastructure and security instead of just reading about it. Everything in here I set up, broke, troubleshot and fixed myself.
 
-> **Note:** This repo is sanitized. IP addresses are masked as `10.X.[VLAN].0/24` and hostnames, usernames and config exports are left out on purpose. Publishing your own internal details isn't a great look for a security project.
+> > **Note:** This repo is sanitized on purpose. IP addresses are masked as `10.X.[VLAN].0/24`, and hostnames, usernames and config exports are left out.
 
 ---
 
