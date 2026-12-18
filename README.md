@@ -56,6 +56,7 @@ flowchart LR
     class GAME off
 ```
 Full design breakdown: [docs/network-design.md](docs/network-design.md)
+
 ---
 
 ## VLAN Layout
