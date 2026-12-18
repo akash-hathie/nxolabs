@@ -4,7 +4,7 @@ This is the stuff that tripped me up while building the lab, what I figured out,
 
 Each lesson follows the same format: **what happened**, **why it happened**, **how I fixed it**, and **the takeaway**.
 
-For how everything is set up, check out [02-network-design.md](02-network-design.md) and [01-firewall-policy.md](01-firewall-policy.md).
+For how everything is set up, check out [01-network-design.md](01-network-design.md) and [02-firewall-policy.md](02-firewall-policy.md).
 
 ---
 
