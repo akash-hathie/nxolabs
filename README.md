@@ -55,7 +55,7 @@ flowchart LR
     class CAMERAS jail
     class GAME off
 ```
-
+Full design breakdown: [docs/network-design.md](docs/network-design.md)
 ---
 
 ## VLAN Layout
