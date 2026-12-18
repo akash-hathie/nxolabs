@@ -22,15 +22,38 @@ I built this to get hands-on with network infrastructure and security instead of
 ## Network Diagram
 
 ```mermaid
-flowchart TD
-    ISP["ISP Router<br/>(DMZ to firewall)"] --> FW["OPNsense Firewall<br/>Protectli VP2430e"]
-    FW -- "802.1Q trunk" --> SW["SODOLA Managed Switch"]
-    SW --> MGMT["VLAN 10 - MGMT<br/>firewall, switch, Proxmox"]
-    SW --> TRUSTED["VLAN 20 - TRUSTED<br/>admin workstation, personal devices"]
-    SW --> SERVERS["VLAN 30 - SERVERS<br/>VMs and services"]
-    SW --> CAMERAS["VLAN 40 - CAMERAS<br/>jailed, no internet"]
-    SW --> IOT["VLAN 50 - IOT<br/>internet only"]
-    SW --> GAME["VLAN 60 - GAME<br/>internet only (disabled)"]
+flowchart LR
+    ISP["ISP Router"] --> FW["OPNsense Firewall"]
+    FW -- "802.1Q trunk" --> SW["SODOLA Switch"]
+
+    subgraph VLANs
+        direction TB
+        MGMT["VLAN 10 · MGMT<br/>infrastructure"]
+        TRUSTED["VLAN 20 · TRUSTED<br/>my devices"]
+        SERVERS["VLAN 30 · SERVERS<br/>VMs and services"]
+        CAMERAS["VLAN 40 · CAMERAS<br/>jailed, no internet"]
+        IOT["VLAN 50 · IOT<br/>internet only"]
+        GAME["VLAN 60 · GAME<br/>disabled"]
+    end
+
+    SW --> MGMT
+    SW --> TRUSTED
+    SW --> SERVERS
+    SW --> CAMERAS
+    SW --> IOT
+    SW --> GAME
+
+    classDef high stroke:#3fb950,stroke-width:2px
+    classDef medium stroke:#d29922,stroke-width:2px
+    classDef low stroke:#db6d28,stroke-width:2px
+    classDef jail stroke:#f85149,stroke-width:3px
+    classDef off stroke:#6e7681,stroke-dasharray:5 5
+
+    class MGMT,TRUSTED high
+    class SERVERS medium
+    class IOT low
+    class CAMERAS jail
+    class GAME off
 ```
 
 ---
